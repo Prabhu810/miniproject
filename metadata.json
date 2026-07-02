@@ -1,0 +1,6 @@
+{
+  "name": "Student Portal Dashboard",
+  "description": "An interactive student portal dashboard featuring navigation tabs, profile management, timetable tracking, library services, fee details, live board publications, and an interactive study schedule.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
